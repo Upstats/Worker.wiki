@@ -14,9 +14,10 @@ $ sudo pip install docker-compose
 
 OR also you can check other official methods of installing docker-compose [here](https://docs.docker.com/compose/install/)
 
-**3. Run Worker**
+**3.Download Setup Files**
 
-Setup configs (Download the sample config file)
+
+Download the sample config file
 
 ```
 
@@ -26,20 +27,20 @@ vim config.env
 
 ```
 
-**4.Config**
-* Create Database in [MongoDb](https://mongodb.com)
+* Setup Database [MongoDB](https://mongodb.com)
 ```
-db - Get DB URL from MongoDB.com
+DB_URI = "MongoDB URI"
 ```
 
-* If you want to enable Email Subscription set `mail_service_enabled` to true.Replace with your SMTP Details for the Functioning.
+* If you want mailing service add your smtp details to config.env
 
 ```
-"mail_service_enabled": false,
-"smtp_host": "smtp.gmail.com",
-"smtp_port": 465,
-"smtp_user": "example@gmail.com",
-"smtp_pass": "---password---",
+
+smtp_host = "smtp.gmail.com"
+smtp_port = 465
+smtp_user = "example@gmail.com"
+smtp_pass = "---password---"
+
 ```
 
 * If you want to enable Telegram Bots Support, Set your Own Credentials.
@@ -51,14 +52,14 @@ api_hash - Telegram App API Hash, get it from my.telegram.org
 
 ```
 
-Download the yml file for docker-compose
+Download the yaml file for docker-compose
 ```
 
 $ wget https://raw.githubusercontent.com/Upstats/Utils/main/docker-compose.yml
 
 ```
 
-Finally, start the worker
+**4.Run Worker**
 
 ```
 
