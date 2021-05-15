@@ -20,7 +20,7 @@ Setup configs (Download the sample config file)
 
 ```
 
-$ mkdir userge && cd userge
+$ mkdir worker && cd worker
 wget https://raw.githubusercontent.com/Upstats/Utils/main/config.env
 vim config.env
 
