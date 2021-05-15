@@ -25,23 +25,23 @@ wget https://raw.githubusercontent.com/Upstats/Utils/main/config.env
 vim config.env
 
 ```
-* Open /config/default.json file and replace with your Details
 ```
 db - Get DB URL from MongoDB.com
-```
-* If you want to enable Email Subscription set ```mail_service_enabled``` to true.Replace with your SMTP Details for the Functioning.
-```
+
+If you want to enable Email Subscription set mail_service_enabled to true.Replace with your SMTP Details for the Functioning.
+
 "mail_service_enabled": false,
 "smtp_host": "smtp.gmail.com",
 "smtp_port": 465,
 "smtp_user": "example@gmail.com",
 "smtp_pass": "---password---",
-```
-* If you want to enable Telegram Bots Support, Set your Own Credentials.
-```
+
+If you want to enable Telegram Bots Support, Set your Own Credentials.
+
 tg_session - Telegram Session String
 api_id - Telegram App API ID, get it from my.telegram.org
 api_hash - Telegram App API Hash, get it from my.telegram.org
+
 ```
 
 Download the yml file for docker-compose
