@@ -44,6 +44,8 @@ smtp_pass = "---password---"
 ```
 
 * If you want to enable Telegram Bots Support, Set your Own Credentials.
+
+to generate Session String, simply run `npx telegram` and provide required details.
 ```
 
 tg_session - Telegram Session String
